@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "375594894865",
+    "project_id": "smartportdz-8fcaa",
+    "storage_bucket": "smartportdz-8fcaa.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:375594894865:android:97ba32ad96ed4adadcd3b0",
+        "android_client_info": {
+          "package_name": "com.example.port_management_system"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDs2_3Nmx7L9eF68k0cI7tdIkx1UxGCX9o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
